@@ -1,5 +1,5 @@
 # 💫 About Me:
-2nd Year BSIT student at Iloilo State University of Fisheries Science and Technology major in Web Mobile Applications 
+3rd Year BSIT student at Iloilo State University of Fisheries Science and Technology major in Web Mobile Applications 
 
 
 ## 🌐 Socials:
